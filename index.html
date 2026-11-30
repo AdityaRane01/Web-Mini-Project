@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Typing Speed Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Typing Speed Game</h1>
+    <p>Type the sentence as fast as you can</p>
+
+    <p id="sentence" class="sentence-box"></p>
+
+    <textarea id="input" placeholder="Start typing here..." oninput="check()"></textarea>
+
+    <div>
+      <button onclick="start()">Start Game</button>
+      <button onclick="restart()">Restart</button>
+    </div>
+
+    <div class="result">
+      <p>Time: <span id="time">60</span>s</p>
+      <p>WPM: <span id="wpm">0</span></p>
+      <p>Accuracy: <span id="accuracy">0</span>%</p>
+    </div>
+
+    <h3 id="message">Press Start Game or start typing</h3>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
